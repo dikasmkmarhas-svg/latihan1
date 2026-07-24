@@ -1,0 +1,145 @@
+[
+    {
+    "data pokemon 1" : {
+        "nama" : "pikachu",
+        "tipe" : "listrik",
+        "kelemahan" : "tanah",
+        "tinggi" : "0.4 m",
+        "berat" : "6.0 kg",
+        "ability" : "listrik statis",
+        "kategori" : "pokemon tikus",
+        "jenis_kelamin" : "laki-laki",
+        "statistik" : {
+            "HP" : "3%",
+            "serangan" : "4%",
+            "pertahanan" : "3%",
+            "serangan_khusus" : "3%",
+            "pertahanan_khusus" : "3%",
+            "kecepatan" : "6%",
+            "versi" : "Pikachu memiliki kantong penampung listrik di kedua pipinya. Ketika marah, Pokémon ini mengeluarkan seluruh listrik yang telah terkumpul."
+        } 
+    },
+
+"data pokemon 2" : {
+        "nama" : "pikachu Gigantemax",
+        "tipe" : "listrik",
+        "kelemahan" : "tanah",
+        "tinggi" : "21.0 m",
+        "berat" : "????kg",
+        "ability" : "listrik statis",
+        "kategori" : "-",
+        "jenis_kelamin" : "laki-laki",
+        "statistik" : {
+            "HP" : "3%",
+            "serangan" : "4%",
+            "pertahanan" : "3%",
+            "serangan_khusus" : "3%",
+            "pertahanan_khusus" : "3%",
+            "kecepatan" : "6%",
+            "versi" : "Berkat kekuatan Gigantamax yang melembung, tubuh Pikachu menggembung dan ekornya memanjang sampai ke langit."
+        } 
+    },
+
+"data pokemon 3" : {
+        "nama" : "charizard",
+        "tipe" : ["api","terbang"],
+        "kelemahan" : ["air","listrik","bebatuan"],
+        "tinggi" : "1.7 m",
+        "berat" : "90.5 kg",
+        "ability" : "kobar api",
+        "kategori" : "pokemon lidah api",
+        "jenis_kelamin" : "laki-laki",
+        "statistik" : {
+            "HP" : "5%",
+            "serangan" : "6%",
+            "pertahanan" : "4%",
+            "serangan_khusus" : "6%",
+            "pertahanan_khusus" : "7%",
+            "kecepatan" : "6%",
+            "versi" : "Api di ujung ekor Charizard yang benar-benar marah akan berkobar putih kebiruan."
+        } 
+    },
+
+    "data pokemon 4" : {
+        "nama" : "mega charizard x",
+        "tipe" : ["api","naga"],
+        "kelemahan" : "tanah",
+        "tinggi" : "21.0 m",
+        "berat" : "????kg",
+        "ability" : "listrik statis",
+        "kategori" : "-",
+        "jenis_kelamin" : "laki-laki",
+        "statistik" : {
+            "HP" : "3%",
+            "serangan" : "4%",
+            "pertahanan" : "3%",
+            "serangan_khusus" : "3%",
+            "pertahanan_khusus" : "3%",
+            "kecepatan" : "6%",
+            "versi" : "Charizard terbang mengarungi langit untuk mencari lawan yang tangguh. Nafasnya berupa api yang sangat panas dan dapat melelehkan apapun. Tetapi ia tidak pernah menyemburkan api tersebut terhadap lawan yang lebih lemah darinya."
+        } 
+    },
+
+    "data pokemon 5" : {
+        "nama" : "mega charizard y",
+        "tipe" : ["api","naga"],
+        "kelemahan" : "tanah",
+        "tinggi" : "21.0 m",
+        "berat" : "????kg",
+        "ability" : "listrik statis",
+        "kategori" : "-",
+        "jenis_kelamin" : "laki-laki",
+        "statistik" : {
+            "HP" : "3%",
+            "serangan" : "4%",
+            "pertahanan" : "3%",
+            "serangan_khusus" : "3%",
+            "pertahanan_khusus" : "3%",
+            "kecepatan" : "6%",
+            "versi" : "Charizard terbang mengarungi langit untuk mencari lawan yang tangguh. Nafasnya berupa api yang sangat panas dan dapat melelehkan apapun. Tetapi ia tidak pernah menyemburkan api tersebut terhadap lawan yang lebih lemah darinya."
+        } 
+    },
+
+    "data pokemon 6" : {
+        "nama" : "charizardGigantemax",
+        "tipe" : "listrik",
+        "kelemahan" : "tanah",
+        "tinggi" : "21.0 m",
+        "berat" : "????kg",
+        "ability" : "listrik statis",
+        "kategori" : "-",
+        "jenis_kelamin" : "laki-laki",
+        "statistik" : {
+            "HP" : "3%",
+            "serangan" : "4%",
+            "pertahanan" : "3%",
+            "serangan_khusus" : "3%",
+            "pertahanan_khusus" : "3%",
+            "kecepatan" : "6%",
+            "versi" : "Berkat kekuatan Gigantamax yang melembung, tubuh Pikachu menggembung dan ekornya memanjang sampai ke langit."
+        } 
+    },
+
+    "data pokemon 7" : {
+        "nama" : "mega blastoise",
+        "tipe" : "air",
+        "kelemahan" : "daun",
+        "tinggi" : "21.0 m",
+        "berat" : "????kg",
+        "ability" : "listrik statis",
+        "kategori" : "-",
+        "jenis_kelamin" : "laki-laki",
+        "statistik" : {
+            "HP" : "3%",
+            "serangan" : "4%",
+            "pertahanan" : "3%",
+            "serangan_khusus" : "3%",
+            "pertahanan_khusus" : "3%",
+            "kecepatan" : "6%",
+            "versi" : "Blastoise memiliki senapan-senapan air yang keluar dari tempurungnya. Senapan-senapan tersebut sangat akurat. Mereka dapat menembak peluru air dengan tingkat akurasi yang cukup untuk mengenai kaleng kosong dari jarak 50 meter."
+        } 
+    }
+
+
+}
+]
